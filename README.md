@@ -1,16 +1,20 @@
-Systems & Rust engineer in Sydney building performance improvements, deterministic financial tooling, and verified AI systems. Notes and explorable explanations at [mazen.au](https://mazen.au).
+## Mazen Alaqbari
 
-### Selected Upstream Contributions
+Sydney, Australia · [mazen.au](https://mazen.au)
 
-| Repo | PR | Status |
+Systems engineer building deterministic Rust tooling, local ASR & ML benchmarks, and verified AI systems.  
+Focused on measurable performance, auditable state, and software that runs fast and locally without black boxes.
+
+### Selected Work
+
+| Project | Summary | Live Surface & Verifiable Proof |
 | :--- | :--- | :--- |
-| [apache/arrow-rs](https://github.com/apache/arrow-rs) | [#12977](https://github.com/apache/arrow-rs/pull/12977) — avoid materializing and re-encoding non-byte-array Parquet dictionaries | Open |
-| [oxc-project/oxc](https://github.com/oxc-project/oxc) | [#32505](https://github.com/oxc-project/oxc/pull/32505) — linear-time, linear-arena template literal inlining in minifier | Open |
+| [**PinyinStream**](https://github.com/maz00z/pinyin-stream) `v3.3.1` | Live CJK subtitle & local ASR desktop and browser system for real-time video immersion. | 9-model, 22,680-run CJK OST-ASR benchmark · [Releases](https://github.com/maz00z/pinyin-stream/releases) |
+| [**lotkit**](https://github.com/maz00z/lotkit) | Deterministic Rust + client-side WASM Australian ETF cost-base, AMIT/E10, and tax-optimal parcel engine. | 100% client-side execution · [lotkit.mazen.au](https://lotkit.mazen.au) · [Releases](https://github.com/maz00z/lotkit/releases) |
+| [**mizan**](https://github.com/maz00z/mizan) | Auditable, public-data-only Rust Shariah screening engine (`AAOIFI SS 21/59`, `DJIM`). | Live 32-company SEC EDGAR Divergence Matrix · [mizan.mazen.au](https://mizan.mazen.au) · [Remote MCP](https://mizan.mazen.au/mcp) |
 
-### Open-Source Tools
+### How I Build
 
-| Tool | What It Solves | Links |
-| :--- | :--- | :--- |
-| [**lotkit**](https://github.com/maz00z/lotkit) | 100% offline Rust cost-base, AMIT/RoC, corporate-action, and tax-optimal parcel engine (WASM browser app + 3-OS CLI + optional stdio MCP with --redact). | [lotkit.mazen.au](https://lotkit.mazen.au) · [Releases](https://github.com/maz00z/lotkit/releases) |
-| [**mizan**](https://github.com/maz00z/mizan) | Auditable, public-data-only rules-as-code Shariah equity screening engine, Divergence Matrix, and per-lot purification calculator (pipes off lotkit). | [mizan.mazen.au](https://mizan.mazen.au) · [Remote MCP](https://mizan.mazen.au/mcp) · [Releases](https://github.com/maz00z/mizan/releases) |
-| [**pinyin-stream**](https://github.com/maz00z/pinyin-stream) | Local-first Mandarin video immersion engine for Firefox & Chrome (VOD lookahead ASR, tone-colored Pinyin, offline CC-CEDICT, 1-key Anki clipping). | [Releases](https://github.com/maz00z/pinyin-stream/releases) |
+- **Systems performance & Rust tooling:** Profile-guided optimization, deterministic cores compiled to native binaries and WASM, and zero-overhead local execution.
+- **Empirical ML & ASR benchmarking:** Grounding model and pipeline choices in reproducible multi-model evaluations rather than guesswork or vendor claims.
+- **Verified AI & decision systems:** Pairing strict type and schema invariants, property-based testing, and public-data audit trails with calibrated AI tooling.
